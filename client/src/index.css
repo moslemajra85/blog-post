@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #172033;
+  background: #f4f6f8;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  color: #ffffff;
+  background: #2563eb;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #c9d2df;
+  border-radius: 6px;
+  padding: 0.75rem 0.85rem;
+  color: #172033;
+  background: #ffffff;
+}
+
+input:focus {
+  border-color: #2563eb;
+  outline: 3px solid #bfdbfe;
+}
+
+label {
+  display: block;
+  color: #4a5568;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.app-shell {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+.app-header {
+  margin-bottom: 1.5rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1;
+}
+
+.app-header p {
+  margin: 0.65rem 0 0;
+  color: #5f6b7a;
+}
+
+.content-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.panel,
+.post-card {
+  border: 1px solid #dce3eb;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgb(23 32 51 / 8%);
+}
+
+.panel {
+  padding: 1.25rem;
+}
+
+.panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.form,
+.comment-form {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.inline-control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.post-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
+}
+
+.post-card {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.post-header {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.post-header h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 1.15rem;
+}
+
+.post-header span {
+  flex: 0 0 auto;
+  color: #5f6b7a;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.comment-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.comment-list li {
+  overflow-wrap: anywhere;
+}
+
+.empty-state {
+  margin: 0;
+  color: #667085;
+}
+
+@media (max-width: 620px) {
+  .app-shell {
+    width: min(100% - 1rem, 960px);
+    padding: 1rem 0;
+  }
+
+  .inline-control {
+    grid-template-columns: 1fr;
+  }
+
+  .post-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
